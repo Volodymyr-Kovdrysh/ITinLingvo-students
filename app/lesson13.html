@@ -1,0 +1,908 @@
+
+<!DOCTYPE html>
+
+
+<html lang="uk" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>13. ЛАБОРАТОРНА РОБОТА №12 &#8212; Інформаційні технології у лінгвістиці</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/lab.css?v=9e99ccb3" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../_static/documentation_options.js?v=0a3c33aa"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'app/lesson13';</script>
+    <link rel="index" title="Індекс" href="../genindex.html" />
+    <link rel="search" title="Пошук" href="../search.html" />
+    <link rel="next" title="14. ЛАБОРАТОРНА РОБОТА №13" href="lesson14.html" />
+    <link rel="prev" title="12. ЛАБОРАТОРНА РОБОТА №11" href="lesson12.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="uk"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Інформаційні технології у лінгвістиці</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Пошук" aria-label="Пошук" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Пошук</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="lesson01.html">1. Основи інформаційних технологій</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson02.html">2. ЛАБОРАТОРНА РОБОТА №1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson03.html">3. ЛАБОРАТОРНА РОБОТА №2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson04.html">4. ЛАБОРАТОРНА РОБОТА №3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson05.html">5. ЛАБОРАТОРНА РОБОТА №4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson06.html">6. ЛАБОРАТОРНА РОБОТА №5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson07.html">7. ЛАБОРАТОРНА РОБОТА №6</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson08.html">8. ЛАБОРАТОРНА РОБОТА №7</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson09.html">9. ЛАБОРАТОРНА РОБОТА №8</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson10.html">10. ЛАБОРАТОРНА РОБОТА №9</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson11.html">11. ЛАБОРАТОРНА РОБОТА №10</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson12.html">12. ЛАБОРАТОРНА РОБОТА №11</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">13. ЛАБОРАТОРНА РОБОТА №12</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson14.html">14. ЛАБОРАТОРНА РОБОТА №13</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson15.html">15. ЛАБОРАТОРНА РОБОТА №14</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Volodymyr-Kovdrysh/ITinLingvo-students/blob/main/docs/app/lesson13.md?plain=1" target="_blank"
+   class="btn btn-sm btn-source-file-button dropdown-item"
+   title="Show source"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-code"></i>
+  </span>
+<span class="btn__text-container">Show source</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Volodymyr-Kovdrysh/ITinLingvo-students/edit/main/docs/app/lesson13.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Volodymyr-Kovdrysh/ITinLingvo-students/issues/new?title=Issue%20on%20page%20%2Fapp/lesson13.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Відкрийте випуск"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Завантажте цю сторінку">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/app/lesson13.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Завантажити вихідний файл"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Друк у форматі PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Повноекранний режим"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Пошук" aria-label="Пошук" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>ЛАБОРАТОРНА РОБОТА №12</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Зміст </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">13.1. План</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">13.2. Методичні вказівки</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">13.2.1. Візуалізація даних та інфографіка</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">13.2.2. Мета, аудиторія, джерела й інформаційна структура</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">13.2.3. Інструменти для створення інфографіки</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">13.2.4. Діаграми, карти та коректне подання даних</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">13.2.5. Візуальна ієрархія, читабельність і доступність</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">13.2.6. Використання ШІ під час створення інфографіки</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">13.2.7. Експорт, публікація та застосування інфографіки в лінгвістиці</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">13.2.8. Джерела даних, зображення й атрибуція</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">13.2.9. Перевірені вебресурси</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">13.3. Практичні завдання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">13.4. Контрольні питання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">13.5. Вимоги до виконання і подання</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="o12">
+<h1><span class="section-number">13. </span>ЛАБОРАТОРНА РОБОТА №12<a class="headerlink" href="#o12" title="Link to this heading">#</a></h1>
+<p><strong>Візуалізація інформації. Інфографіка</strong></p>
+<div class="lab-block lab-goal admonition">
+<p class="admonition-title">Мета роботи</p>
+<p>Опанувати сучасні прийоми створення інфографіки: визначати мету й аудиторію, добирати перевірені дані, обирати доречний тип візуалізації, створювати діаграми й карти без спотворення змісту, оформлювати джерела, перевіряти читабельність і доступність та публікувати готову роботу.</p>
+</div>
+<section id="id1">
+<h2><span class="section-number">13.1. </span>План<a class="headerlink" href="#id1" title="Link to this heading">#</a></h2>
+<div class="lab-block lab-plan docutils container">
+<ol class="arabic simple">
+<li><p>Візуалізація даних та інфографіка.</p></li>
+<li><p>Мета, аудиторія, джерела й інформаційна структура.</p></li>
+<li><p>Інструменти для створення інфографіки.</p></li>
+<li><p>Діаграми, карти та коректне подання даних.</p></li>
+<li><p>Візуальна ієрархія, читабельність і доступність.</p></li>
+<li><p>Використання ШІ під час створення інфографіки.</p></li>
+<li><p>Експорт, публікація та застосування інфографіки в лінгвістиці.</p></li>
+</ol>
+</div>
+</section>
+<section id="id2">
+<h2><span class="section-number">13.2. </span>Методичні вказівки<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
+<p>Вебресурси й функції сервісів, згадані в цій лабораторній роботі, перевірено <strong>22.08.2026</strong>. Інтерфейси, тарифи й обмеження онлайн-сервісів можуть змінюватися, тому орієнтуйтеся насамперед на <strong>потрібний результат</strong>, а не на точну назву кнопки чи пункту меню.</p>
+<p>Базовим середовищем для пояснень у цій роботі є <strong>Piktochart</strong>. Практичні дії сформульовано так, щоб їх можна було виконати також у Canva, Visme, Creately або іншому редакторі з аналогічними можливостями. <strong>Купувати платний тариф не потрібно.</strong></p>
+<section id="id3">
+<h3><span class="section-number">13.2.1. </span>Візуалізація даних та інфографіка<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
+<p><strong>Візуалізація даних</strong> — це графічне подання числових, категоріальних, просторових або інших даних для полегшення порівняння, пошуку закономірностей та пояснення результатів.</p>
+<p><strong>Інфографіка</strong> — цілісне візуальне повідомлення, яке поєднує текст, числа, діаграми, карти, піктограми, ілюстрації та інші елементи навколо однієї теми або висновку.</p>
+<p>Інфографіка не є просто «красивою картинкою». Вона повинна відповідати на конкретне інформаційне запитання й показувати, <strong>звідки взято дані та як вони пов’язані з висновком</strong>.</p>
+<p>Поширені типи інфографіки:</p>
+<ul class="simple">
+<li><p><strong>статистична</strong> — числа, частки, частоти, порівняння;</p></li>
+<li><p><strong>порівняльна</strong> — зіставлення двох або кількох об’єктів;</p></li>
+<li><p><strong>хронологічна</strong> — події або зміни в часі;</p></li>
+<li><p><strong>процесна</strong> — послідовність етапів;</p></li>
+<li><p><strong>картографічна</strong> — географічний або просторовий розподіл;</p></li>
+<li><p><strong>структурна</strong> — класифікація, склад системи, ієрархія;</p></li>
+<li><p><strong>змішана</strong> — поєднання кількох типів у межах одного повідомлення.</p></li>
+</ul>
+<p>Добра інфографіка:</p>
+<ul class="simple">
+<li><p>має зрозумілу мету;</p></li>
+<li><p>використовує перевірені джерела;</p></li>
+<li><p>не спотворює числові співвідношення;</p></li>
+<li><p>має чітку візуальну ієрархію;</p></li>
+<li><p>містить достатньо пояснень для самостійного розуміння;</p></li>
+<li><p>не перевантажена декоративними елементами.</p></li>
+</ul>
+</section>
+<section id="id4">
+<h3><span class="section-number">13.2.2. </span>Мета, аудиторія, джерела й інформаційна структура<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
+<p>До відкриття редактора визначте:</p>
+<ol class="arabic simple">
+<li><p><strong>тему</strong>;</p></li>
+<li><p><strong>цільову аудиторію</strong>;</p></li>
+<li><p><strong>головне повідомлення або запитання</strong>;</p></li>
+<li><p>джерела фактів і даних;</p></li>
+<li><p>тип майбутньої інфографіки;</p></li>
+<li><p>приблизну послідовність блоків.</p></li>
+</ol>
+<p>Наприклад, тема «Мовні сім’ї Європи» ще не визначає інфографіку. Потрібно уточнити мету: показати кількість мов у сім’ях, географічний розподіл, генеалогічні зв’язки або порівняти кілька класифікацій.</p>
+<p>Для фактичних і числових даних використовуйте насамперед:</p>
+<ul class="simple">
+<li><p>офіційні бази й сайти установ;</p></li>
+<li><p>академічні словники та корпуси;</p></li>
+<li><p>наукові публікації;</p></li>
+<li><p>статистичні або профільні бази даних;</p></li>
+<li><p>інші джерела, де зрозуміло походження інформації.</p></li>
+</ul>
+<p>Для кожного важливого числового показника зафіксуйте:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>показник — значення — одиниця — період/дата — джерело
+</pre></div>
+</div>
+<p>Не змішуйте в одній діаграмі дані, отримані за різними методиками або за різні періоди, якщо це не пояснено.</p>
+<p>Перед створенням макета корисно зробити просту схему:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Заголовок
+├── короткий вступ / головний висновок
+├── блок 1
+├── блок 2
+├── діаграма або карта
+├── блок 3
+└── джерела
+</pre></div>
+</div>
+</section>
+<section id="id5">
+<h3><span class="section-number">13.2.3. </span>Інструменти для створення інфографіки<a class="headerlink" href="#id5" title="Link to this heading">#</a></h3>
+<p>У цій роботі базовим редактором є <strong>Piktochart</strong>. Станом на дату перевірки безкоштовний план дозволяє створювати необмежену кількість візуальних проєктів, використовувати безкоштовні шаблони, діаграми й карти, імпортувати дані та публікувати результат за вебпосиланням.</p>
+<p>Важливе поточне обмеження <strong>Piktochart Free</strong>:</p>
+<ul class="simple">
+<li><p>доступно <strong>2 завантаження PNG на акаунт</strong>;</p></li>
+<li><p>ліміт завантажень після використання не поновлюється;</p></li>
+<li><p>PDF і PowerPoint не є форматами завантаження Free-плану;</p></li>
+<li><p>доступно 60 AI-кредитів на місяць.</p></li>
+</ul>
+<p>Тому не витрачайте download-кредити на проміжні варіанти. Перевіряйте роботу через редактор і попередній перегляд, а PNG завантажуйте після завершення.</p>
+<p>Для входу Piktochart підтримує реєстрацію через e-mail, Google або Facebook. Для входу через e-mail сервіс використовує одноразовий код (OTP), а не звичайний постійний пароль.</p>
+<p>Альтернативні редактори:</p>
+<ul class="simple">
+<li><p><strong>Canva</strong> — шаблони інфографіки, діаграми, карти та спільне редагування;</p></li>
+<li><p><strong>Visme</strong> — інфографіка, діаграми, карти, інтерактивний контент;</p></li>
+<li><p><strong>Creately</strong> — діаграми, схеми, інфографічні шаблони та спільна робота.</p></li>
+</ul>
+<p>Безкоштовні плани цих сервісів мають різні обмеження на шаблони, експорт, брендування або кількість елементів. Якщо використовуєте альтернативний сервіс, у звіті коротко зазначте його поточне обмеження, яке вплинуло на роботу.</p>
+</section>
+<section id="id6">
+<h3><span class="section-number">13.2.4. </span>Діаграми, карти та коректне подання даних<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
+<p>Тип візуалізації повинен відповідати типу даних.</p>
+<p>Загальні орієнтири:</p>
+<ul class="simple">
+<li><p><strong>стовпчикова або смугова діаграма</strong> — порівняння категорій;</p></li>
+<li><p><strong>лінійна діаграма</strong> — зміни показника в часі;</p></li>
+<li><p><strong>кругова або кільцева діаграма</strong> — проста структура цілого з невеликою кількістю категорій;</p></li>
+<li><p><strong>точкова діаграма</strong> — зв’язок між двома числовими змінними;</p></li>
+<li><p><strong>карта</strong> — дані, де географічне розташування має зміст;</p></li>
+<li><p><strong>timeline</strong> — послідовність подій у часі.</p></li>
+</ul>
+<p>Не використовуйте карту лише тому, що вона виглядає ефектно. Якщо географічна координата не пояснює дані, краще вибрати інший тип візуалізації.</p>
+<p>Для стовпчикових і смугових діаграм довжина стовпчика кодує величину, тому вісь значень зазвичай повинна починатися з <strong>нуля</strong>. Обрізана вісь може візуально перебільшити різницю між значеннями.</p>
+<p>Перевіряйте:</p>
+<ul class="simple">
+<li><p>одиниці вимірювання;</p></li>
+<li><p>підписи осей;</p></li>
+<li><p>легенду;</p></li>
+<li><p>порядок категорій;</p></li>
+<li><p>період даних;</p></li>
+<li><p>масштаб;</p></li>
+<li><p>точність відсотків;</p></li>
+<li><p>сумісність кольорів із фактичним значенням.</p></li>
+</ul>
+<p>У Piktochart дані для діаграми можна:</p>
+<ul class="simple">
+<li><p>ввести вручну;</p></li>
+<li><p>імпортувати з CSV, XLS або XLSX;</p></li>
+<li><p>пов’язати з Google Sheets.</p></li>
+</ul>
+<p>Якщо використовуєте Google Sheets, поточний механізм Piktochart вимагає надати таблиці доступ за посиланням. Тому <strong>не використовуйте для такого імпорту персональні або конфіденційні дані</strong>.</p>
+<p>Інтерактивні властивості діаграм зберігаються в опублікованій вебверсії. У завантаженому PNG діаграма є статичною.</p>
+<p>Piktochart також підтримує карти, але дані для карти редагуються окремо; імпорт табличних даних у карту може бути недоступний. Якщо картографічний сценарій не підходить до теми або до можливостей редактора, замініть карту доречною діаграмою, timeline чи структурною схемою.</p>
+</section>
+<section id="id7">
+<h3><span class="section-number">13.2.5. </span>Візуальна ієрархія, читабельність і доступність<a class="headerlink" href="#id7" title="Link to this heading">#</a></h3>
+<p>Інфографіка повинна залишатися зрозумілою без усного пояснення автора.</p>
+<p>Використовуйте:</p>
+<ul class="simple">
+<li><p>один головний заголовок;</p></li>
+<li><p>короткі підзаголовки;</p></li>
+<li><p>виразну різницю між заголовком, основним текстом і примітками;</p></li>
+<li><p>достатні відступи;</p></li>
+<li><p>узгоджену палітру;</p></li>
+<li><p>обмежену кількість шрифтів;</p></li>
+<li><p>короткі текстові блоки;</p></li>
+<li><p>підписи безпосередньо біля даних, якщо це спрощує читання.</p></li>
+</ul>
+<p>Колір не повинен бути <strong>єдиним</strong> способом розрізнення категорій. За потреби використовуйте також підписи, символи, тип лінії, форму маркера або інші ознаки.</p>
+<p>Для звичайного тексту орієнтуйтеся на достатній контраст із тлом. WCAG 2.2 використовує для звичайного тексту мінімальне співвідношення контрасту <strong>4.5:1</strong>, а для великого тексту — <strong>3:1</strong>.</p>
+<p>Не перетворюйте великі абзаци на дрібний текст усередині зображення. Якщо інфографіка публікується на сайті, додайте поруч <strong>короткий текстовий підсумок</strong>, а для складної інфографіки — опис основних даних, зв’язків і висновків. Візуальна інфографіка не повинна бути єдиним способом отримати важливу інформацію.</p>
+</section>
+<section id="id8">
+<h3><span class="section-number">13.2.6. </span>Використання ШІ під час створення інфографіки<a class="headerlink" href="#id8" title="Link to this heading">#</a></h3>
+<p>Piktochart має AI-інструменти, які можуть створювати чернетку візуального матеріалу з теми, тексту або документа. Безкоштовний акаунт отримує обмежену кількість AI-кредитів.</p>
+<p>ШІ можна використовувати для:</p>
+<ul class="simple">
+<li><p>початкового варіанта структури;</p></li>
+<li><p>пошуку варіантів композиції;</p></li>
+<li><p>скорочення власного тексту до коротких тез;</p></li>
+<li><p>створення чернетки дизайну.</p></li>
+</ul>
+<p>ШІ <strong>не є джерелом фактичних даних</strong>. Усі числа, дати, цитати, класифікації та посилання потрібно перевіряти за зовнішніми джерелами.</p>
+<p>Piktochart AI не слід сприймати як автоматичний статистичний аналізатор. Зокрема, AI-генератор не створює надійні діаграми безпосередньо з сирого CSV як аналітичний інструмент. Для числових даних використовуйте окремий механізм Charts і перевірені таблиці.</p>
+<p>Використання ШІ <strong>не є обов’язковим</strong> для цієї лабораторної роботи. Якщо ви його застосовували, зазначте це у звіті й коротко опишіть, що було перевірено або виправлено вручну.</p>
+</section>
+<section id="id9">
+<h3><span class="section-number">13.2.7. </span>Експорт, публікація та застосування інфографіки в лінгвістиці<a class="headerlink" href="#id9" title="Link to this heading">#</a></h3>
+<p>Після завершення роботи збережіть редаговану версію проєкту в сервісі й перевірте її через Preview.</p>
+<p>У Piktochart Free для цієї лабораторної достатньо:</p>
+<ol class="arabic simple">
+<li><p>завантажити фінальну інфографіку як <strong>PNG</strong>;</p></li>
+<li><p>опублікувати її через <strong>Share → Public on the web</strong>;</p></li>
+<li><p>скопіювати публічне URL-посилання.</p></li>
+</ol>
+<p>Не публікуйте в інфографіці персональні дані, приватні документи або матеріал, який не призначений для відкритого доступу.</p>
+<p>Приклади застосування інфографіки в лінгвістиці:</p>
+<ul class="simple">
+<li><p>порівняння частот мовних одиниць;</p></li>
+<li><p>структура словника або корпусу;</p></li>
+<li><p>етапи перекладацького процесу;</p></li>
+<li><p>класифікація перекладацьких трансформацій;</p></li>
+<li><p>історія розвитку мови;</p></li>
+<li><p>мовні сім’ї та ареали;</p></li>
+<li><p>соціолінгвістична статистика;</p></li>
+<li><p>порівняння граматичних систем;</p></li>
+<li><p>результати невеликого корпусного дослідження.</p></li>
+</ul>
+<p>Інфографіка не замінює джерельні дані й текстовий аналіз. Її завдання — <strong>стисло й чесно представити головне повідомлення</strong>.</p>
+</section>
+<section id="id10">
+<h3><span class="section-number">13.2.8. </span>Джерела даних, зображення й атрибуція<a class="headerlink" href="#id10" title="Link to this heading">#</a></h3>
+<p>У нижній частині інфографіки або в окремому блоці <strong>«Джерела»</strong> вкажіть походження даних.</p>
+<p>Для вебджерела достатній мінімум:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Назва ресурсу / автор — назва матеріалу — URL — дата доступу
+</pre></div>
+</div>
+<p>Якщо використовуєте зовнішні зображення або іконки, перевірте умови їх використання. Для матеріалів із Wikimedia Commons або Openverse зафіксуйте автора й ліцензію.</p>
+<p>Не подавайте зображення пошукової видачі Google як джерело. Джерелом є сторінка автора, установи або репозиторію, де опубліковано сам матеріал.</p>
+</section>
+<section id="id11">
+<h3><span class="section-number">13.2.9. </span>Перевірені вебресурси<a class="headerlink" href="#id11" title="Link to this heading">#</a></h3>
+<p>Нижче наведено ресурси, перевірені <strong>22.08.2026</strong>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Ресурс</p></th>
+<th class="head"><p>Призначення</p></th>
+<th class="head"><p>URL</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Piktochart</p></td>
+<td><p>базовий редактор інфографіки</p></td>
+<td><p><a class="reference external" href="https://piktochart.com/">https://piktochart.com/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Piktochart Pricing</p></td>
+<td><p>актуальні можливості Free та платних планів</p></td>
+<td><p><a class="reference external" href="https://piktochart.com/pricing/">https://piktochart.com/pricing/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Piktochart Free Account</p></td>
+<td><p>актуальні обмеження безкоштовного акаунта</p></td>
+<td><p><a class="reference external" href="https://support.piktochart.com/article/39-free-account">https://support.piktochart.com/article/39-free-account</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Piktochart Data Import</p></td>
+<td><p>імпорт CSV/XLS/XLSX і Google Sheets</p></td>
+<td><p><a class="reference external" href="https://support.piktochart.com/article/469-import-data-to-charts">https://support.piktochart.com/article/469-import-data-to-charts</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Piktochart Sharing</p></td>
+<td><p>публікація й URL-посилання</p></td>
+<td><p><a class="reference external" href="https://support.piktochart.com/article/466-sharing-and-publishing">https://support.piktochart.com/article/466-sharing-and-publishing</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Canva Infographics</p></td>
+<td><p>альтернативний редактор інфографіки</p></td>
+<td><p><a class="reference external" href="https://www.canva.com/create/infographics/">https://www.canva.com/create/infographics/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Visme Infographics</p></td>
+<td><p>альтернативний редактор інфографіки</p></td>
+<td><p><a class="reference external" href="https://www.visme.co/make-infographics/">https://www.visme.co/make-infographics/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Creately Infographics</p></td>
+<td><p>альтернативний редактор інфографіки</p></td>
+<td><p><a class="reference external" href="https://creately.com/lp/infographic-software-online/">https://creately.com/lp/infographic-software-online/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Datawrapper Academy</p></td>
+<td><p>довідка з вибору й оформлення діаграм</p></td>
+<td><p><a class="reference external" href="https://www.datawrapper.de/academy">https://www.datawrapper.de/academy</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>W3C WAI: Complex Images</p></td>
+<td><p>доступність діаграм та інфографіки</p></td>
+<td><p><a class="reference external" href="https://www.w3.org/WAI/tutorials/images/complex/">https://www.w3.org/WAI/tutorials/images/complex/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>W3C: Contrast Minimum</p></td>
+<td><p>вимоги до контрасту тексту</p></td>
+<td><p><a class="reference external" href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Wikimedia Commons</p></td>
+<td><p>медіаматеріали з указаними ліцензіями</p></td>
+<td><p><a class="reference external" href="https://commons.wikimedia.org/">https://commons.wikimedia.org/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Openverse</p></td>
+<td><p>пошук Creative Commons і public-domain контенту</p></td>
+<td><p><a class="reference external" href="https://openverse.org/">https://openverse.org/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>goQR</p></td>
+<td><p>створення статичного QR-коду</p></td>
+<td><p><a class="reference external" href="https://goqr.me/">https://goqr.me/</a></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<section id="id12">
+<h2><span class="section-number">13.3. </span>Практичні завдання<a class="headerlink" href="#id12" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Ознайомтеся з <strong>Piktochart</strong> і ще одним редактором із переліку Canva / Visme / Creately. Порівняйте щонайменше чотири характеристики: шаблони, роботу з діаграмами, імпорт даних, публікацію, експорт або обмеження безкоштовного плану.</p></li>
+<li><p>Оберіть тему інфографіки, пов’язану з мовознавством, перекладом, цифровою гуманітаристикою або навчанням мов. Сформулюйте <strong>цільову аудиторію</strong> й одне головне повідомлення, яке має зрозуміти читач.</p></li>
+<li><p>Знайдіть щонайменше <strong>два перевірені джерела</strong>. Для числових даних обов’язково зафіксуйте значення, одиницю вимірювання, період і джерело.</p></li>
+<li><p>Підготуйте робочу таблицю або структурований список даних. Якщо використовуєте числові показники, перевірте їх одиниці, сумісність і відсутність пропущених значень.</p></li>
+<li><p>Визначте тип майбутньої інфографіки: статистична, порівняльна, хронологічна, процесна, картографічна, структурна або змішана. У звіті одним реченням поясніть вибір.</p></li>
+<li><p>Складіть ескіз або wireframe з <strong>4–6 логічних блоків</strong> до початку детального оформлення.</p></li>
+<li><p>Створіть новий проєкт у Piktochart або іншому обраному редакторі. Якщо працюєте в Piktochart Free, <strong>не витрачайте download-кредити на проміжні версії</strong>.</p></li>
+<li><p>Додайте заголовок, короткий вступ або основний висновок і реалізуйте заплановані 4–6 блоків.</p></li>
+<li><p>Налаштуйте візуальну ієрархію: заголовки, основний текст, акценти, відступи й кольорову палітру. Використовуйте не більше кількох узгоджених шрифтів і перевірте читабельність кирилиці.</p></li>
+<li><p>Створіть щонайменше <strong>одну діаграму</strong> на основі реальних даних. Дані можна ввести вручну або імпортувати з CSV/XLS/XLSX; для Google Sheets використовуйте лише дані, які можна безпечно відкрити за посиланням.</p></li>
+<li><p>Обґрунтуйте тип діаграми. Перевірте підписи, одиниці, легенду й масштаб. Для стовпчикової або смугової діаграми перевірте, що обрізана вісь не перебільшує різницю між значеннями.</p></li>
+<li><p>Якщо тема має реальний географічний аспект, додайте карту й підпишіть її. Якщо географія не має змістового значення, замість карти створіть timeline, процесну схему або структурну візуалізацію.</p></li>
+<li><p>Додайте щонайменше <strong>два доречні графічні елементи</strong> — іконки, ілюстрації або зображення. Для зовнішніх матеріалів зафіксуйте джерело й умови використання.</p></li>
+<li><p>Додайте в саму інфографіку компактний блок <strong>«Джерела»</strong> або короткі посилання біля відповідних даних.</p></li>
+<li><p>Перевірте доступність і читабельність: контраст тексту, розмір шрифту, відсутність надмірно довгих абзаців і ситуацій, де категорії можна розрізнити лише за кольором.</p></li>
+<li><p>Перегляньте готовий проєкт у Preview. Якщо працюєте в Piktochart Free, після фінальної перевірки завантажте <strong>один фінальний PNG</strong>, зберігаючи другий download-кредит як резерв.</p></li>
+<li><p>Опублікуйте інфографіку онлайн і відкрийте публічне посилання в приватному режимі браузера. Переконайтеся, що воно не вимагає прав редагування або доступу до приватних матеріалів.</p></li>
+<li><p>Додайте інфографіку до сайту, створеного в ЛР №10, або до іншої навчальної вебсторінки. Поруч розмістіть <strong>3–5 речень текстового підсумку</strong>, що передає основні дані й висновок інфографіки.</p></li>
+<li><p>Створіть статичний <strong>QR-код</strong> для публічної сторінки або інфографіки. Проскануйте його смартфоном і до відкриття перевірте очікуваний домен.</p></li>
+<li><p>Напишіть <strong>1–2 абзаци висновків</strong>: які рішення допомогли передати дані, які обмеження має створена візуалізація та що читач не повинен висновувати з неї без додаткового аналізу.</p></li>
+</ol>
+</section>
+<section id="id13">
+<h2><span class="section-number">13.4. </span>Контрольні питання<a class="headerlink" href="#id13" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Що таке візуалізація даних і чим інфографіка відрізняється від окремої діаграми?</p></li>
+<li><p>Які основні типи інфографіки ви знаєте й для яких задач вони підходять?</p></li>
+<li><p>Чому перед створенням інфографіки потрібно визначити аудиторію й головне повідомлення?</p></li>
+<li><p>Яку інформацію про джерело числових даних потрібно зафіксувати?</p></li>
+<li><p>За якими ознаками обирають тип діаграми?</p></li>
+<li><p>Чому стовпчикові й смугові діаграми зазвичай повинні починатися від нуля?</p></li>
+<li><p>Коли використання карти в інфографіці є змістовно виправданим?</p></li>
+<li><p>Чому колір не повинен бути єдиним способом розрізнення категорій?</p></li>
+<li><p>Які елементи створюють візуальну ієрархію інфографіки?</p></li>
+<li><p>Які актуальні обмеження має безкоштовний план Piktochart щодо завантаження результату?</p></li>
+<li><p>Якими способами дані можна додати до діаграми в Piktochart?</p></li>
+<li><p>Чим інтерактивна діаграма в опублікованій вебверсії відрізняється від діаграми в PNG?</p></li>
+<li><p>Які ризики виникають при імпорті даних через публічне посилання Google Sheets?</p></li>
+<li><p>Для чого в інфографіці потрібно вказувати джерела даних і медіаматеріалів?</p></li>
+<li><p>Які можливості й обмеження має використання ШІ для створення інфографіки?</p></li>
+<li><p>Чому AI-згенерований текст або числа не можна використовувати без перевірки?</p></li>
+<li><p>Які вимоги доступності потрібно враховувати для складної інфографіки, опублікованої на сайті?</p></li>
+<li><p>Для чого поруч з інфографікою на вебсторінці потрібен текстовий підсумок або опис?</p></li>
+<li><p>Як QR-код може використовуватися для поширення інфографіки та що потрібно перевірити перед переходом?</p></li>
+<li><p>Чому інфографіка не може повністю замінити вихідні дані й текстовий аналіз?</p></li>
+</ol>
+</section>
+<section id="id14">
+<h2><span class="section-number">13.5. </span>Вимоги до виконання і подання<a class="headerlink" href="#id14" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Виконайте <strong>практичні завдання 1–20</strong>.</p></li>
+<li><p>У результаті має бути створено:</p>
+<ul class="simple">
+<li><p>одну завершену інфографіку;</p></li>
+<li><p>щонайменше одну діаграму на основі перевірених даних;</p></li>
+<li><p>блок із джерелами;</p></li>
+<li><p>публічне посилання;</p></li>
+<li><p>QR-код;</p></li>
+<li><p>текстовий опис інфографіки на навчальній вебсторінці.</p></li>
+</ul>
+</li>
+<li><p>Для звіту подавайте <strong>результати</strong>, а не скріншоти кожного натискання. Достатньо:</p>
+<ul class="simple">
+<li><p>короткого порівняння двох редакторів;</p></li>
+<li><p>опису теми, аудиторії й структури;</p></li>
+<li><p>таблиці або переліку вихідних даних;</p></li>
+<li><p>фінального зображення інфографіки;</p></li>
+<li><p>URL і QR-коду;</p></li>
+<li><p>переліку джерел;</p></li>
+<li><p>короткого аналізу прийнятих рішень;</p></li>
+<li><p>висновків.</p></li>
+</ul>
+</li>
+<li><p>Дайте відповіді на <strong>20 контрольних питань</strong>.</p></li>
+<li><p>Оформіть звіт одним документом у форматі <strong>PDF</strong>.</p></li>
+<li><p>Якщо використовували генеративний ШІ, коротко зазначте:</p>
+<ul class="simple">
+<li><p>який інструмент застосовано;</p></li>
+<li><p>для якої операції;</p></li>
+<li><p>що було перевірено або виправлено вручну.</p></li>
+</ul>
+</li>
+<li><p>Не включайте у відкриту інфографіку персональні, конфіденційні або неопубліковані дані.</p></li>
+<li><p>Перевірте, що публічне посилання й QR-код відкриваються без прав редагування.</p></li>
+<li><p>Подайте звіт у Google Classroom до встановленого дедлайну.</p></li>
+<li><p>Схема імені файлу:</p></li>
+</ol>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>&lt;група&gt;_&lt;ПрізвищеІм’я&gt;_ЛР12.pdf
+</pre></div>
+</div>
+<p>Наприклад:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>143_ПетренкоІван_ЛР12.pdf
+</pre></div>
+</div>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="lesson12.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">попередній</p>
+        <p class="prev-next-title"><span class="section-number">12. </span>ЛАБОРАТОРНА РОБОТА №11</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="lesson14.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">наступний</p>
+        <p class="prev-next-title"><span class="section-number">14. </span>ЛАБОРАТОРНА РОБОТА №13</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Зміст
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">13.1. План</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">13.2. Методичні вказівки</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">13.2.1. Візуалізація даних та інфографіка</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">13.2.2. Мета, аудиторія, джерела й інформаційна структура</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">13.2.3. Інструменти для створення інфографіки</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">13.2.4. Діаграми, карти та коректне подання даних</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">13.2.5. Візуальна ієрархія, читабельність і доступність</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">13.2.6. Використання ШІ під час створення інфографіки</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">13.2.7. Експорт, публікація та застосування інфографіки в лінгвістиці</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">13.2.8. Джерела даних, зображення й атрибуція</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">13.2.9. Перевірені вебресурси</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">13.3. Практичні завдання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">13.4. Контрольні питання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">13.5. Вимоги до виконання і подання</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Автор Василь МАЦЕНКО, Володимир КОВДРИШ
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2025, Василь МАЦЕНКО, Володимир КОВДРИШ.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

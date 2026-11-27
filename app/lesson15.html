@@ -1,0 +1,864 @@
+
+<!DOCTYPE html>
+
+
+<html lang="uk" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>15. ЛАБОРАТОРНА РОБОТА №14 &#8212; Інформаційні технології у лінгвістиці</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=eba8b062" />
+    <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/lab.css?v=9e99ccb3" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script src="../_static/documentation_options.js?v=0a3c33aa"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'app/lesson15';</script>
+    <link rel="index" title="Індекс" href="../genindex.html" />
+    <link rel="search" title="Пошук" href="../search.html" />
+    <link rel="prev" title="14. ЛАБОРАТОРНА РОБОТА №13" href="lesson14.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="uk"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search..."
+         aria-label="Search..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Інформаційні технології у лінгвістиці</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Пошук" aria-label="Пошук" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Пошук</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        <ul class="current nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="lesson01.html">1. Основи інформаційних технологій</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson02.html">2. ЛАБОРАТОРНА РОБОТА №1</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson03.html">3. ЛАБОРАТОРНА РОБОТА №2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson04.html">4. ЛАБОРАТОРНА РОБОТА №3</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson05.html">5. ЛАБОРАТОРНА РОБОТА №4</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson06.html">6. ЛАБОРАТОРНА РОБОТА №5</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson07.html">7. ЛАБОРАТОРНА РОБОТА №6</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson08.html">8. ЛАБОРАТОРНА РОБОТА №7</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson09.html">9. ЛАБОРАТОРНА РОБОТА №8</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson10.html">10. ЛАБОРАТОРНА РОБОТА №9</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson11.html">11. ЛАБОРАТОРНА РОБОТА №10</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson12.html">12. ЛАБОРАТОРНА РОБОТА №11</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson13.html">13. ЛАБОРАТОРНА РОБОТА №12</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lesson14.html">14. ЛАБОРАТОРНА РОБОТА №13</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">15. ЛАБОРАТОРНА РОБОТА №14</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/Volodymyr-Kovdrysh/ITinLingvo-students/blob/main/docs/app/lesson15.md?plain=1" target="_blank"
+   class="btn btn-sm btn-source-file-button dropdown-item"
+   title="Show source"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-code"></i>
+  </span>
+<span class="btn__text-container">Show source</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Volodymyr-Kovdrysh/ITinLingvo-students/edit/main/docs/app/lesson15.md" target="_blank"
+   class="btn btn-sm btn-source-edit-button dropdown-item"
+   title="Suggest edit"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/Volodymyr-Kovdrysh/ITinLingvo-students/issues/new?title=Issue%20on%20page%20%2Fapp/lesson15.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Відкрийте випуск"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Завантажте цю сторінку">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/app/lesson15.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Завантажити вихідний файл"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Друк у форматі PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Повноекранний режим"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Пошук" aria-label="Пошук" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>ЛАБОРАТОРНА РОБОТА №14</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Зміст </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">15.1. План</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">15.2. Методичні вказівки</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">15.2.1. Медіаграмотність і стійкість до маніпуляцій</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">15.2.2. Фактчекінг і перевірка джерел</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">15.2.3. Верифікація фото</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">15.2.4. Верифікація відео</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">15.2.5. Оцінювання месенджер-каналів і акаунтів</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">15.2.6. Перевірка волонтерської організації або збору</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">15.2.7. Боти, тролі та координована поведінка</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">15.2.8. ІПСО, пропаганда й інформаційні наративи</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">15.2.9. Журналістські стандарти й інформаційні бульбашки</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">15.2.10. Відповідальне поширення контенту</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">15.2.11. Перевірені вебресурси</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">15.3. Практичні завдання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id15">15.4. Контрольні питання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">15.5. Вимоги до виконання і подання</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="o14">
+<h1><span class="section-number">15. </span>ЛАБОРАТОРНА РОБОТА №14<a class="headerlink" href="#o14" title="Link to this heading">#</a></h1>
+<p><strong>Медіаграмотність: як не піддаватися маніпуляціям? (курс Prometheus)</strong></p>
+<div class="lab-block lab-goal admonition">
+<p class="admonition-title">Мета роботи</p>
+<p>Розвинути практичні навички медіаграмотності й фактчекінгу: оцінювати джерела та повідомлення, перевіряти фото й відео, відрізняти факти від суджень, аналізувати дезінформаційні та пропагандистські наративи, відповідально поширювати контент і застосовувати інструменти верифікації на матеріалах курсу Prometheus та відкритих фактчекінгових ресурсів.</p>
+</div>
+<section id="id1">
+<h2><span class="section-number">15.1. </span>План<a class="headerlink" href="#id1" title="Link to this heading">#</a></h2>
+<div class="lab-block lab-plan docutils container">
+<ol class="arabic simple">
+<li><p>Медіаграмотність і стійкість до маніпуляцій.</p></li>
+<li><p>Фактчекінг і перевірка джерел.</p></li>
+<li><p>Верифікація фото та відео.</p></li>
+<li><p>Оцінювання месенджер-каналів, акаунтів і волонтерських ініціатив.</p></li>
+<li><p>Боти, тролі, координована поведінка та фактчекінгові проєкти.</p></li>
+<li><p>ІПСО, пропаганда й інформаційні наративи.</p></li>
+<li><p>Журналістські стандарти, упередження й інформаційні бульбашки.</p></li>
+<li><p>Відповідальне поширення контенту та проходження курсу Prometheus.</p></li>
+</ol>
+</div>
+</section>
+<section id="id2">
+<h2><span class="section-number">15.2. </span>Методичні вказівки<a class="headerlink" href="#id2" title="Link to this heading">#</a></h2>
+<p>Вебресурси й структура курсу, використані в цій лабораторній роботі, перевірено <strong>22.08.2026</strong>.</p>
+<p>Курс Prometheus, на якому базується робота, зараз має назву <strong>«Медіаграмотність: як не піддаватися маніпуляціям?»</strong>. Він доступний постійно, є безкоштовним, має українську мову навчання, орієнтовну тривалість <strong>30 годин</strong> і передбачає сертифікат після успішного виконання завдань.</p>
+<p>Актуальна програма містить п’ять модулів:</p>
+<ol class="arabic simple">
+<li><p><strong>Медіаграмотність в умовах інформаційної війни</strong> — 4 лекції.</p></li>
+<li><p><strong>Фактчекінг в умовах інформаційної війни</strong> — 8 лекцій.</p></li>
+<li><p><strong>Інформаційно-психологічні операції (ІПСО) під час війни</strong> — 5 лекцій.</p></li>
+<li><p><strong>Журналістика під час війни: як оцінити якість медіа</strong> — 5 лекцій.</p></li>
+<li><p><strong>Інформаційний фронт: як медіаграмотно створювати та поширювати контент</strong> — 4 лекції.</p></li>
+</ol>
+<p>Ця лабораторна не замінює сам курс. Методичні вказівки нижче допомагають систематизувати матеріал і виконати практичну частину без прив’язки до застарілих назв кнопок або інтерфейсу платформи.</p>
+<section id="id3">
+<h3><span class="section-number">15.2.1. </span>Медіаграмотність і стійкість до маніпуляцій<a class="headerlink" href="#id3" title="Link to this heading">#</a></h3>
+<p><strong>Медіаграмотність</strong> — це не правило «нікому не вірити». Практично вона означає вміння:</p>
+<ul class="simple">
+<li><p>з’ясувати походження повідомлення;</p></li>
+<li><p>відрізнити факт від думки, інтерпретації або припущення;</p></li>
+<li><p>перевірити дату, контекст і першоджерело;</p></li>
+<li><p>помітити емоційний тиск;</p></li>
+<li><p>порівняти інформацію з незалежними джерелами;</p></li>
+<li><p>усвідомлювати власні упередження;</p></li>
+<li><p>не поширювати твердження, яке не вдалося перевірити.</p></li>
+</ul>
+<p>У першому модулі курсу також розглядається <strong>теорія інокуляції</strong>: попереднє знайомство з типовими прийомами маніпуляції та слабкими прикладами таких прийомів може підвищувати стійкість до подальших спроб переконання.</p>
+<p>Це не означає, що людина після одного тренування стає «імунною» до дезінформації. Перевірка інформації залишається постійною практикою.</p>
+</section>
+<section id="id4">
+<h3><span class="section-number">15.2.2. </span>Фактчекінг і перевірка джерел<a class="headerlink" href="#id4" title="Link to this heading">#</a></h3>
+<p><strong>Фактчекінг</strong> — це відтворюваний процес перевірки фактологічного твердження за доступними доказами й джерелами.</p>
+<p>Починайте з конкретизації твердження:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Що саме стверджується?
+Хто це стверджує?
+Коли?
+На які дані або джерело посилається?
+Що саме можна перевірити?
+</pre></div>
+</div>
+<p>Типова послідовність:</p>
+<ol class="arabic simple">
+<li><p>знайти <strong>першоджерело</strong>, а не лише репост або скріншот;</p></li>
+<li><p>перевірити дату й контекст;</p></li>
+<li><p>відкрити посилання, документ, дослідження або статистику, на які посилається автор;</p></li>
+<li><p>знайти незалежне підтвердження;</p></li>
+<li><p>перевірити, чи не змішані факт і оцінка;</p></li>
+<li><p>зафіксувати джерела так, щоб інша людина могла повторити перевірку.</p></li>
+</ol>
+<p>Фактчекінговий проєкт <strong>VoxCheck</strong> прямо описує такий відтворюваний підхід: перевіряються твердження, які містять факти, дані або статистику; ключові твердження підкріплюються посиланнями на джерела, а перевага надається першоджерелам.</p>
+<p><strong>StopFake</strong> спеціалізується на перевірці й спростуванні дезінформації та пропагандистських повідомлень, пов’язаних з Україною, і публікує власну методологію та політику виправлень.</p>
+<p>Фактчекінгову публікацію також потрібно читати критично: перевіряйте наведені в ній джерела, методику та те, чи справді висновок відповідає доказам.</p>
+</section>
+<section id="id5">
+<h3><span class="section-number">15.2.3. </span>Верифікація фото<a class="headerlink" href="#id5" title="Link to this heading">#</a></h3>
+<p>Для зображення спочатку поставте три запитання:</p>
+<ol class="arabic simple">
+<li><p><strong>Чи це саме те зображення, за яке його видають?</strong></p></li>
+<li><p><strong>Коли й де воно з’явилося раніше?</strong></p></li>
+<li><p><strong>Чи відповідає підпис до зображення його реальному контексту?</strong></p></li>
+</ol>
+<p>Корисні інструменти:</p>
+<ul class="simple">
+<li><p><strong>Google Lens</strong> — пошук такого або схожих зображень і сторінок, де вони з’являються;</p></li>
+<li><p><strong>TinEye</strong> — пошук збігів, зокрема обрізаних, змінених або масштабованих версій.</p></li>
+</ul>
+<p>Практична схема:</p>
+<ol class="arabic simple">
+<li><p>збережіть зображення або скопіюйте його URL;</p></li>
+<li><p>перевірте його щонайменше двома способами;</p></li>
+<li><p>перегляньте старіші знайдені публікації;</p></li>
+<li><p>порівняйте кадрування, підпис, дату й контекст;</p></li>
+<li><p>знайдіть першоджерело або найранішу <strong>доступну вам</strong> публікацію;</p></li>
+<li><p>перевірте, чи не використане старе зображення для опису нової події.</p></li>
+</ol>
+<p>Не називайте автоматично найстаріший результат пошуку «оригіналом»: пошуковий індекс не містить усього Інтернету.</p>
+<p><strong>Метадані</strong> можуть бути допоміжним джерелом, але не доказом самі по собі. Вони часто видаляються платформами, можуть бути неповними або зміненими.</p>
+</section>
+<section id="id6">
+<h3><span class="section-number">15.2.4. </span>Верифікація відео<a class="headerlink" href="#id6" title="Link to this heading">#</a></h3>
+<p>Перевірка відео часто починається не із «зворотного пошуку відео», а з аналізу <strong>окремих ключових кадрів</strong>.</p>
+<p>Базова послідовність:</p>
+<ol class="arabic simple">
+<li><p>знайдіть найранішу доступну публікацію;</p></li>
+<li><p>перевірте автора/акаунт і опис;</p></li>
+<li><p>порівняйте дату публікації з подією;</p></li>
+<li><p>виберіть кілька інформативних кадрів;</p></li>
+<li><p>виконайте пошук цих кадрів як зображень;</p></li>
+<li><p>перевірте написи, номерні знаки, погоду, тіні, архітектуру, рельєф та інші орієнтири;</p></li>
+<li><p>порівняйте з незалежними джерелами.</p></li>
+</ol>
+<p>Для складніших задач існує <strong>InVID-WeVerify Verification Plugin</strong>, який об’єднує інструменти для роботи з ключовими кадрами, зображеннями, контекстом і фактчеками.</p>
+<p>Наявність «ознак монтажу» в автоматичному forensic-інструменті не є достатньою підставою самостійно оголошувати відео фейковим. Результат потрібно підтверджувати контекстом і додатковими доказами.</p>
+</section>
+<section id="id7">
+<h3><span class="section-number">15.2.5. </span>Оцінювання месенджер-каналів і акаунтів<a class="headerlink" href="#id7" title="Link to this heading">#</a></h3>
+<p>Для Telegram-каналу, Viber-спільноти, сторінки чи іншого акаунта не існує однієї ознаки, яка автоматично доводить надійність або ненадійність.</p>
+<p>Перевіряйте сукупність сигналів:</p>
+<ul class="simple">
+<li><p>чи веде на канал посилання з офіційного сайту установи;</p></li>
+<li><p>точне ім’я/handle;</p></li>
+<li><p>історію публікацій;</p></li>
+<li><p>наявність посилань на першоджерела;</p></li>
+<li><p>чи виправляє автор помилки;</p></li>
+<li><p>чи відрізняються власні повідомлення від репостів;</p></li>
+<li><p>чи є неприродне масове дублювання однакових повідомлень;</p></li>
+<li><p>чи використовуються анонімні «інсайдери» без можливості незалежної перевірки;</p></li>
+<li><p>чи систематично підміняються факти емоційними закликами.</p></li>
+</ul>
+<p>Не приєднуйтесь до підозрілих закритих груп і не передавайте їм персональні дані лише заради виконання лабораторної.</p>
+</section>
+<section id="id8">
+<h3><span class="section-number">15.2.6. </span>Перевірка волонтерської організації або збору<a class="headerlink" href="#id8" title="Link to this heading">#</a></h3>
+<p>Перед переказом коштів перевірте:</p>
+<ul class="simple">
+<li><p>хто є організатором;</p></li>
+<li><p>чи збігаються реквізити з офіційними каналами;</p></li>
+<li><p>чи є історія діяльності та звіти;</p></li>
+<li><p>чи можна підтвердити заявлену мету збору;</p></li>
+<li><p>чи є незалежні згадки або рекомендації;</p></li>
+<li><p>чи не підмінено реквізити в копії допису.</p></li>
+</ul>
+<p>Факт реєстрації організації сам по собі не гарантує доброчесності, так само як відсутність великого сайту не доводить шахрайство. Потрібна сукупність перевірок.</p>
+<p>У цій лабораторній <strong>не потрібно переказувати кошти</strong>.</p>
+</section>
+<section id="id9">
+<h3><span class="section-number">15.2.7. </span>Боти, тролі та координована поведінка<a class="headerlink" href="#id9" title="Link to this heading">#</a></h3>
+<p>Не можна надійно визначити бота лише за аватаркою, малою кількістю фото або відсутністю особистих дописів.</p>
+<p>Більш змістовні сигнали:</p>
+<ul class="simple">
+<li><p>багато однакових або майже однакових повідомлень;</p></li>
+<li><p>синхронні публікації;</p></li>
+<li><p>однакові формулювання в різних акаунтах;</p></li>
+<li><p>повторювані посилання;</p></li>
+<li><p>неприродна інтенсивність активності;</p></li>
+<li><p>мережа акаунтів, які систематично підсилюють одне одного.</p></li>
+</ul>
+<p>Ці ознаки можуть свідчити про <strong>координовану поведінку</strong>, але висновок має спиратися на кілька незалежних сигналів.</p>
+</section>
+<section id="id10">
+<h3><span class="section-number">15.2.8. </span>ІПСО, пропаганда й інформаційні наративи<a class="headerlink" href="#id10" title="Link to this heading">#</a></h3>
+<p>Третій модуль курсу присвячений інформаційно-психологічним операціям, інструментам пропаганди, російським дезінформаційним наративам та способам протидії їм.</p>
+<p>Під час аналізу конкретного повідомлення розділяйте:</p>
+<ul class="simple">
+<li><p><strong>твердження</strong>, яке можна перевірити;</p></li>
+<li><p><strong>емоційний фрейм</strong>;</p></li>
+<li><p><strong>інтерпретацію</strong>;</p></li>
+<li><p><strong>цільову аудиторію</strong>;</p></li>
+<li><p><strong>заклик до дії</strong>;</p></li>
+<li><p>можливий <strong>наратив</strong>, у який вбудовано повідомлення.</p></li>
+</ul>
+<p>Не називайте будь-яку помилку або неприємну думку «ІПСО». Для сильного висновку про координовану інформаційну операцію потрібні дані про систематичність, канали поширення, повторювані наративи, цілі та інші ознаки.</p>
+<p>У звіті краще аналізувати <strong>вже задокументований приклад</strong> із курсу, StopFake або VoxCheck, а не повторно поширювати неперевірений контент.</p>
+</section>
+<section id="id11">
+<h3><span class="section-number">15.2.9. </span>Журналістські стандарти й інформаційні бульбашки<a class="headerlink" href="#id11" title="Link to this heading">#</a></h3>
+<p>Для оцінювання новин корисно перевіряти:</p>
+<ul class="simple">
+<li><p><strong>достовірність</strong> і чітке зазначення джерел;</p></li>
+<li><p><strong>точність</strong> фактів, чисел, цитат і назв;</p></li>
+<li><p><strong>відокремлення фактів від коментарів</strong>;</p></li>
+<li><p><strong>повноту</strong> суттєвого контексту;</p></li>
+<li><p><strong>баланс</strong> релевантних позицій там, де існує реальний конфлікт сторін або інтересів.</p></li>
+</ul>
+<p>Баланс не означає, що до перевіреного факту потрібно штучно додавати «протилежну думку».</p>
+<p>Інститут масової інформації у своїх моніторингах окремо оцінює достовірність, баланс та відокремлення фактів від коментарів.</p>
+<p><strong>Інформаційна бульбашка</strong> виникає, коли користувач систематично отримує обмежений набір позицій через власний вибір джерел, соціальне оточення, рекомендаційні алгоритми або поєднання цих факторів.</p>
+<p>Практична протидія — свідомо перевіряти першоджерела й читати кілька якісних джерел із різними редакційними перспективами.</p>
+</section>
+<section id="id12">
+<h3><span class="section-number">15.2.10. </span>Відповідальне поширення контенту<a class="headerlink" href="#id12" title="Link to this heading">#</a></h3>
+<p>Перед репостом або пересиланням повідомлення запитайте:</p>
+<ol class="arabic simple">
+<li><p>Чи знаю я першоджерело?</p></li>
+<li><p>Чи актуальна дата?</p></li>
+<li><p>Чи не вирвано матеріал із контексту?</p></li>
+<li><p>Чи можу підтвердити ключове твердження?</p></li>
+<li><p>Чи не створює поширення ризику для людей або безпеки?</p></li>
+<li><p>Чи потрібне взагалі додаткове поширення?</p></li>
+</ol>
+<p>Якщо перевірити повідомлення не вдалося, безпечніша дія — <strong>не поширювати його як факт</strong>.</p>
+</section>
+<section id="id13">
+<h3><span class="section-number">15.2.11. </span>Перевірені вебресурси<a class="headerlink" href="#id13" title="Link to this heading">#</a></h3>
+<p>Нижче наведено ресурси, перевірені <strong>22.08.2026</strong>.</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Ресурс</p></th>
+<th class="head"><p>Призначення</p></th>
+<th class="head"><p>URL</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Prometheus: «Медіаграмотність: як не піддаватися маніпуляціям?»</p></td>
+<td><p>базовий курс лабораторної</p></td>
+<td><p><a class="reference external" href="https://prometheus.org.ua/prometheus-free/resisting-media-manipulation/">https://prometheus.org.ua/prometheus-free/resisting-media-manipulation/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>StopFake</p></td>
+<td><p>фактчекінг і дослідження дезінформації</p></td>
+<td><p><a class="reference external" href="https://www.stopfake.org/uk/">https://www.stopfake.org/uk/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>VoxCheck</p></td>
+<td><p>фактчекінг і відкрита методологія перевірки</p></td>
+<td><p><a class="reference external" href="https://voxcheck.voxukraine.org/">https://voxcheck.voxukraine.org/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>Google Lens / Search by image</p></td>
+<td><p>пошук за зображенням</p></td>
+<td><p><a class="reference external" href="https://support.google.com/websearch/answer/1325808?hl=uk">https://support.google.com/websearch/answer/1325808?hl=uk</a></p></td>
+</tr>
+<tr class="row-even"><td><p>TinEye</p></td>
+<td><p>reverse image search</p></td>
+<td><p><a class="reference external" href="https://tineye.com/">https://tineye.com/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>InVID-WeVerify Verification Plugin</p></td>
+<td><p>інструменти верифікації фото й відео</p></td>
+<td><p><a class="reference external" href="https://weverify.eu/verification-plugin/">https://weverify.eu/verification-plugin/</a></p></td>
+</tr>
+<tr class="row-even"><td><p>Інститут масової інформації</p></td>
+<td><p>журналістські стандарти й моніторинги</p></td>
+<td><p><a class="reference external" href="https://imi.org.ua/">https://imi.org.ua/</a></p></td>
+</tr>
+<tr class="row-odd"><td><p>«Фільтр»: словник з медіаграмотності</p></td>
+<td><p>термінологічна довідка</p></td>
+<td><p><a class="reference external" href="https://filter.mkip.gov.ua/slovnyk-z-mediagramotnosti/">https://filter.mkip.gov.ua/slovnyk-z-mediagramotnosti/</a></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<section id="id14">
+<h2><span class="section-number">15.3. </span>Практичні завдання<a class="headerlink" href="#id14" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Відкрийте актуальну сторінку курсу <strong>«Медіаграмотність: як не піддаватися маніпуляціям?»</strong>, увійдіть на Prometheus і приєднайтеся до курсу. Зафіксуйте URL, дату доступу, кількість модулів та заявлену тривалість.</p></li>
+<li><p>Пройдіть <strong>усі 5 модулів</strong> курсу та виконайте обов’язкові завдання/тести, потрібні для його успішного завершення.</p></li>
+<li><p>Отримайте сертифікат Prometheus. Збережіть його у форматі, який надає платформа, та перевірте, чи містить сертифікат посилання або інший спосіб перевірки автентичності.</p></li>
+<li><p>Для кожного модуля складіть <strong>короткий конспект 4–6 речень</strong>: головна ідея, один новий інструмент або поняття та один практичний сценарій застосування.</p></li>
+<li><p>Оберіть <strong>один уже спростований публічний кейс</strong> на StopFake. Відкрийте першоджерела, на які посилається фактчек, і побудуйте власний ланцюжок <code class="docutils literal notranslate"><span class="pre">твердження</span> <span class="pre">→</span> <span class="pre">доказ</span> <span class="pre">→</span> <span class="pre">джерело</span> <span class="pre">→</span> <span class="pre">висновок</span></code>. Не копіюйте текст спростування дослівно.</p></li>
+<li><p>Повторіть попереднє завдання для одного матеріалу <strong>VoxCheck</strong>. Порівняйте, як два проєкти показують джерела, аргументацію та виправлення.</p></li>
+<li><p>Візьміть зображення з навчального або вже спростованого кейсу. Перевірте його через <strong>Google Lens</strong> і <strong>TinEye</strong>. Зафіксуйте 3–5 релевантних збігів, найранішу знайдену вами публікацію та поясніть, чому її не можна автоматично назвати оригіналом.</p></li>
+<li><p>Для одного навчального або вже перевіреного відеокейсу виділіть 2–3 ключові кадри вручну або за допомогою InVID-WeVerify. Виконайте пошук кадрів і перевірте дату, місце та контекст. Не використовуйте графічно травматичний матеріал.</p></li>
+<li><p>Проаналізуйте <strong>один публічний Telegram-канал, Viber-спільноту або інший інформаційний канал</strong>, бажано офіційний або навчально запропонований викладачем. Перевірте походження, джерела, історію, спосіб виправлення помилок і відмінність між власними повідомленнями та репостами.</p></li>
+<li><p>Оберіть одну реальну волонтерську організацію або публічний збір <strong>без переказу коштів</strong>. Опишіть, які відкриті ознаки дозволяють перевірити організатора, реквізити, історію діяльності та звітність.</p></li>
+<li><p>Візьміть один уже задокументований приклад пропагандистського або дезінформаційного наративу з курсу, StopFake чи VoxCheck. Розділіть його на: фактологічне твердження, емоційний фрейм, цільову аудиторію, прийом впливу й можливий заклик до дії.</p></li>
+<li><p>Оберіть одну новинну публікацію. Перевірте її за критеріями: джерела, точність, відокремлення фактів від коментарів, суттєвий контекст і, де доречно, баланс позицій.</p></li>
+<li><p>Складіть <strong>«Пам’ятку відповідального поширення інформації»</strong> з 10 коротких правил. Щонайменше три правила мають стосуватися фото/відео, месенджерів або безпеки під час війни.</p></li>
+<li><p>Підготуйте короткий підсумок: <strong>три навички, які ви реально змінили або почали застосовувати після проходження курсу</strong>, і один тип інформації, який тепер перевірятимете інакше.</p></li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Примітка</p>
+<p>Якщо актуальна сторінка курсу відкривається, але навчальна платформа, тести або сертифікат тимчасово технічно недоступні:</p>
+<ul class="simple">
+<li><p>зафіксуйте URL, дату й повідомлення про помилку;</p></li>
+<li><p>не реєструйтеся на випадковому сторонньому «дзеркалі» курсу;</p></li>
+<li><p>погодьте з викладачем альтернативне підтвердження виконання.</p></li>
+</ul>
+</div>
+</section>
+<section id="id15">
+<h2><span class="section-number">15.4. </span>Контрольні питання<a class="headerlink" href="#id15" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Що таке медіаграмотність і чому вона не зводиться до правила «не вірити фейкам»?</p></li>
+<li><p>У чому полягає ідея теорії інокуляції?</p></li>
+<li><p>Що таке фактчекінг і які твердження можна перевірити фактчекінговими методами?</p></li>
+<li><p>Чому пошук у Google сам по собі ще не є завершеним фактчекінгом?</p></li>
+<li><p>Чим першоджерело відрізняється від репосту або вторинного переказу?</p></li>
+<li><p>Які основні кроки перевірки зображення?</p></li>
+<li><p>Чим Google Lens і TinEye корисні для різних аспектів reverse image search?</p></li>
+<li><p>Чому найстаріший знайдений результат не обов’язково є оригінальним джерелом зображення?</p></li>
+<li><p>Яку роль можуть відігравати метадані й чому їм не можна довіряти як єдиному доказу?</p></li>
+<li><p>Як використання ключових кадрів допомагає перевіряти відео?</p></li>
+<li><p>Які ознаки доцільно перевіряти під час оцінювання месенджер-каналу або акаунта?</p></li>
+<li><p>Чому одну зовнішню ознаку профілю не можна вважати доказом того, що акаунт є ботом?</p></li>
+<li><p>Що таке координована інформаційна поведінка і які сигнали можуть на неї вказувати?</p></li>
+<li><p>Які перевірки потрібно виконати перед пожертвою волонтерській організації або збору?</p></li>
+<li><p>Чим фактологічне твердження відрізняється від емоційного фрейму або інтерпретації?</p></li>
+<li><p>Чому не кожну помилку або суперечливе повідомлення коректно називати ІПСО?</p></li>
+<li><p>Які журналістські стандарти допомагають оцінити якість новинного матеріалу?</p></li>
+<li><p>Що таке інформаційна бульбашка і які фактори можуть її формувати?</p></li>
+<li><p>Які ризики створює поширення неперевіреної інформації під час війни?</p></li>
+<li><p>Які мінімальні перевірки ви повинні виконати перед тим, як поширити сумнівне повідомлення як факт?</p></li>
+</ol>
+</section>
+<section id="id16">
+<h2><span class="section-number">15.5. </span>Вимоги до виконання і подання<a class="headerlink" href="#id16" title="Link to this heading">#</a></h2>
+<ol class="arabic simple">
+<li><p>Виконайте <strong>практичні завдання 1–14</strong>.</p></li>
+<li><p>Підготуйте звіт у форматі <strong>PDF</strong>, що містить:</p>
+<ul class="simple">
+<li><p>назву й актуальний URL курсу;</p></li>
+<li><p>короткий опис його 5 модулів;</p></li>
+<li><p>конспекти модулів;</p></li>
+<li><p>підтвердження успішного завершення курсу;</p></li>
+<li><p>аналіз кейсів StopFake і VoxCheck;</p></li>
+<li><p>результати reverse image та video verification;</p></li>
+<li><p>аналіз інформаційного каналу;</p></li>
+<li><p>перевірку волонтерської організації/збору;</p></li>
+<li><p>аналіз одного інформаційного наративу;</p></li>
+<li><p>оцінювання одного новинного матеріалу;</p></li>
+<li><p>пам’ятку відповідального поширення інформації;</p></li>
+<li><p>відповіді на контрольні питання;</p></li>
+<li><p>висновки.</p></li>
+</ul>
+</li>
+<li><p>Сертифікат Prometheus подайте окремим файлом або в інший спосіб, який дозволяє перевірити його автентичність. Не публікуйте сертифікат у відкритому доступі без потреби.</p></li>
+<li><p>Для зовнішніх кейсів указуйте <strong>URL і дату доступу</strong>. Не вставляйте до звіту великі копії дезінформаційного матеріалу, якщо достатньо короткого опису й посилання.</p></li>
+<li><p>Не включайте у звіт приватні листування, персональні дані сторонніх осіб, непублічні скріншоти або травматичні зображення.</p></li>
+<li><p>Завантажте матеріали в Google Classroom до встановленого дедлайну.</p></li>
+<li><p>Схема імені файлу звіту:</p></li>
+</ol>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>&lt;група&gt;_&lt;ПрізвищеІм’я&gt;_ЛР14.pdf
+</pre></div>
+</div>
+<p>Наприклад:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>143_ПетренкоІван_ЛР14.pdf
+</pre></div>
+</div>
+</section>
+</section>
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="lesson14.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">попередній</p>
+        <p class="prev-next-title"><span class="section-number">14. </span>ЛАБОРАТОРНА РОБОТА №13</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+  <div class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Зміст
+  </div>
+  <nav class="bd-toc-nav page-toc">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id1">15.1. План</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id2">15.2. Методичні вказівки</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id3">15.2.1. Медіаграмотність і стійкість до маніпуляцій</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id4">15.2.2. Фактчекінг і перевірка джерел</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id5">15.2.3. Верифікація фото</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id6">15.2.4. Верифікація відео</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id7">15.2.5. Оцінювання месенджер-каналів і акаунтів</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id8">15.2.6. Перевірка волонтерської організації або збору</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id9">15.2.7. Боти, тролі та координована поведінка</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id10">15.2.8. ІПСО, пропаганда й інформаційні наративи</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id11">15.2.9. Журналістські стандарти й інформаційні бульбашки</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id12">15.2.10. Відповідальне поширення контенту</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#id13">15.2.11. Перевірені вебресурси</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id14">15.3. Практичні завдання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id15">15.4. Контрольні питання</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#id16">15.5. Вимоги до виконання і подання</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Автор Василь МАЦЕНКО, Володимир КОВДРИШ
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2025, Василь МАЦЕНКО, Володимир КОВДРИШ.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
